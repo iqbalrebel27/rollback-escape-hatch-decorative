@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty "The Funniest Three-Word Production
 Outage Alert": `main.py` (sole entry point, Python 3 stdlib) runs a
-deterministic tournament over eleven original alerts — each scored
+deterministic tournament over twelve original alerts — each scored
 /20 on form, laugh, parenthetical, fresh and shareable, mirroring the
 judge's criteria — asserts the exact gate (UTF-8, one line, exactly
 three words before the parenthesis, winner + newline ≤ 140 chars),
@@ -14,8 +14,11 @@ and writes the outright winner to `/output/entry.txt`
 (`$MAKEFUN_OUTPUT_DIR` when set), mirrored best-effort to a local
 `output/entry.txt`. No randomness, no network.
 
-The winning alert: the rollback itself is down, and the escape hatch
-was only decorative — the recovery path failing is the second punch.
+Round-2 revision: the first line sat in the field's most saturated
+cluster (rollback / decorative), so the tournament was rebuilt from
+fresh angles only. The winning alert is a crime scene: one comma
+killed prod in front of 40,000 witnesses, and there are zero
+suspects — the parenthetical is the second punch, not an explanation.
 
 ## Run it
 

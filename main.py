@@ -1,27 +1,31 @@
 #!/usr/bin/env python3
 """Three-word production outage alert + parenthetical, <=140 chars.
 
-Deterministic tournament over original candidates, each scored /20 on
-form, laugh, parenthetical, fresh, shareable (judge criteria order).
-Winner written to $MAKEFUN_OUTPUT_DIR/entry.txt, else /output/entry.txt,
-mirrored best-effort to local output/entry.txt. Stdlib only.
+Round-2 revision: the round-1 line sat in the field's most saturated
+cluster (rollback / decorative), so this tournament is rebuilt from
+fresh angles only -- crime-scene comma, named spinner, coupon stack,
+escaped control group -- each scored /20 on form, laugh, parenthetical,
+fresh, shareable (judge criteria order). Winner written to
+$MAKEFUN_OUTPUT_DIR/entry.txt, else /output/entry.txt, mirrored
+best-effort to local output/entry.txt. Stdlib only, deterministic.
 """
 import os
 import sys
 
 # (line, form, laugh, parenthetical, fresh, shareable)
 CANDIDATES = [
-    ("Rollback Also Down (the escape hatch was decorative)", 20, 19, 19, 19, 19),
-    ("Deploy Was Confident (production respectfully disagrees)", 20, 17, 17, 16, 17),
-    ("Hotfix Needs Hotfix (its sibling is already paging)", 20, 17, 18, 16, 16),
-    ("Green Tests Lied (production read the fine print)", 20, 16, 17, 15, 16),
-    ("Pager Is Singing (nobody taught it that song)", 20, 15, 15, 16, 15),
-    ("Cache Is Lying (the database left hours ago)", 20, 16, 16, 14, 15),
-    ("Everyone Is Oncall (the rota achieved sentience)", 20, 16, 15, 17, 15),
-    ("Latency Has Opinions (it replies whenever it feels like it)", 20, 14, 14, 15, 13),
-    ("Backup Was Theoretical (restore has entered the chat)", 20, 15, 15, 14, 14),
-    ("Database Said No (the cache is pretending otherwise)", 20, 14, 15, 13, 14),
-    ("Status Page Smiles (the graphs are screaming)", 20, 15, 14, 15, 14),
+    ("Comma Killed Prod (40,000 witnesses, zero suspects)", 20, 19, 20, 19, 19),
+    ("Coupons Stacked Infinitely (customers are being paid to shop)", 20, 18, 19, 19, 18),
+    ("Customers Named Spinner (Gerald has a fan club now)", 17, 18, 18, 20, 20),
+    ("Control Group Escaped (everyone is the experiment now)", 18, 18, 18, 20, 18),
+    ("Investor Demo Froze (the spinner pitched for nine minutes)", 19, 18, 18, 18, 18),
+    ("Firewall Locked Staff (attackers retained guest access)", 20, 17, 18, 19, 16),
+    ("Everything Costs Zero (customers noticed before we did)", 19, 17, 17, 18, 17),
+    ("Chair Sold Repeatedly (9,000 buyers, one chair)", 17, 18, 18, 19, 16),
+    ("Logs Confessed Everything (legal joined the incident call)", 19, 17, 17, 18, 16),
+    ("Midnight Happened Twice (orders from tomorrow are late)", 17, 17, 17, 19, 16),
+    ("Dashboard Turned Red (someone called it festive)", 18, 16, 17, 18, 16),
+    ("Vault Locked Itself (the key is inside, obviously)", 19, 16, 16, 17, 15),
 ]
 
 
